@@ -1,0 +1,9 @@
+{
+  "versionCode": 13,
+  "notes": [
+    "Group your list by author, series, genre and more",
+    "Import from Book Catalogue, with half-star ratings",
+    "Fetching covers no longer gets stuck, and its progress stays at the top",
+    "Library filters and bulk select are easier to use"
+  ]
+}
