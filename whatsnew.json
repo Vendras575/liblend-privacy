@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
+  "versionCode": 14,
   "notes": [
-    "Group your list by author, series, genre and more",
-    "Import from Book Catalogue, with half-star ratings",
-    "Fetching covers no longer gets stuck, and its progress stays at the top",
-    "Library filters and bulk select are easier to use"
+    "\"Fill in missing details\" now also finds the series for your books",
+    "Group your list by series, or by author then series",
+    "A clearer new-version pop-up that lists what's new",
+    "Fetching covers no longer gets stuck, and its progress stays at the top"
   ]
 }
