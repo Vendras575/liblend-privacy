@@ -1,11 +1,21 @@
 {
-  "versionCode": 15,
+  "versionCode": 16,
   "notes": [
-    "Settings is tidier: short category pages with switches",
-    "Privacy policy and account deletion links in Settings > About and help",
-    "The update pop-up now lists only what's new since your version"
+    "Library screen is simpler: one toolbar row, with Series, Select books, Collections and Locations in a ⋯ menu",
+    "New book in a followed series: tapping the notification opens that series",
+    "Home shows the new book with Add to wishlist and Dismiss buttons",
+    "Finding series is steadier and retries when the lookup is busy"
   ],
   "releases": [
+    {
+      "versionCode": 16,
+      "notes": [
+        "Library screen is simpler: one toolbar row, with Series, Select books, Collections and Locations in a ⋯ menu",
+        "New book in a followed series: tapping the notification opens that series",
+        "Home shows the new book with Add to wishlist and Dismiss buttons",
+        "Finding series is steadier and retries when the lookup is busy"
+      ]
+    },
     {
       "versionCode": 15,
       "notes": [
