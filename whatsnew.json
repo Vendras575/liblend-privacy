@@ -1,9 +1,27 @@
 {
-  "versionCode": 14,
+  "versionCode": 15,
   "notes": [
-    "\"Fill in missing details\" now also finds the series for your books",
-    "Group your list by series, or by author then series",
-    "A clearer new-version pop-up that lists what's new",
-    "Fetching covers no longer gets stuck, and its progress stays at the top"
+    "Settings is tidier: short category pages with switches",
+    "Privacy policy and account deletion links in Settings > About and help",
+    "The update pop-up now lists only what's new since your version"
+  ],
+  "releases": [
+    {
+      "versionCode": 15,
+      "notes": [
+        "Settings is tidier: short category pages with switches",
+        "Privacy policy and account deletion links in Settings > About and help",
+        "The update pop-up now lists only what's new since your version"
+      ]
+    },
+    {
+      "versionCode": 14,
+      "notes": [
+        "\"Fill in missing details\" now also finds the series for your books",
+        "Group your list by series, or by author then series",
+        "A clearer new-version pop-up that lists what's new",
+        "Fetching covers no longer gets stuck, and its progress stays at the top"
+      ]
+    }
   ]
 }
