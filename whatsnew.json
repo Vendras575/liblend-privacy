@@ -1,10 +1,17 @@
 {
-  "versionCode": 18,
+  "versionCode": 19,
   "notes": [
-    "A newly scanned or added book now gets its series looked up right away",
-    "Book page says \"Looking for its series\" while it is still waiting for an answer"
+    "Update pop-up: the list of changes scrolls, and can show up to 12 changes",
+    "Book page hides the Series and Collections rows when a book has none"
   ],
   "releases": [
+    {
+      "versionCode": 19,
+      "notes": [
+        "Update pop-up: the list of changes scrolls, and can show up to 12 changes",
+        "Book page hides the Series and Collections rows when a book has none"
+      ]
+    },
     {
       "versionCode": 18,
       "notes": [
