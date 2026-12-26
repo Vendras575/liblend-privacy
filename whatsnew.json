@@ -1,12 +1,23 @@
 {
-  "versionCode": 16,
+  "versionCode": 17,
   "notes": [
-    "Library screen is simpler: one toolbar row, with Series, Select books, Collections and Locations in a ⋯ menu",
-    "New book in a followed series: tapping the notification opens that series",
-    "Home shows the new book with Add to wishlist and Dismiss buttons",
+    "Book page: series, collections, dates, earlier reads and review are changed in Edit and saved with Save",
+    "Book page shows \"Not in a series\" instead of an Add button",
+    "Library screen: one toolbar row with a ⋯ menu for Series, Select books, Collections and Locations",
+    "New book in a followed series: tapping the notification opens it, and Home has Add to wishlist and Dismiss",
     "Finding series is steadier and retries when the lookup is busy"
   ],
   "releases": [
+    {
+      "versionCode": 17,
+      "notes": [
+        "Book page: series, collections, dates, earlier reads and review are changed in Edit and saved with Save",
+        "Book page shows \"Not in a series\" instead of an Add button",
+        "Library screen: one toolbar row with a ⋯ menu for Series, Select books, Collections and Locations",
+        "New book in a followed series: tapping the notification opens it, and Home has Add to wishlist and Dismiss",
+        "Finding series is steadier and retries when the lookup is busy"
+      ]
+    },
     {
       "versionCode": 16,
       "notes": [
