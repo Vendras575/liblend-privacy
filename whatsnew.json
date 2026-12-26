@@ -1,10 +1,17 @@
 {
-  "versionCode": 17,
+  "versionCode": 18,
   "notes": [
-    "Book page: series, collections, dates, earlier reads and review are changed in Edit and saved with Save",
-    "Book page shows \"Not in a series\" instead of an Add button"
+    "A newly scanned or added book now gets its series looked up right away",
+    "Book page says \"Looking for its series\" while it is still waiting for an answer"
   ],
   "releases": [
+    {
+      "versionCode": 18,
+      "notes": [
+        "A newly scanned or added book now gets its series looked up right away",
+        "Book page says \"Looking for its series\" while it is still waiting for an answer"
+      ]
+    },
     {
       "versionCode": 17,
       "notes": [
